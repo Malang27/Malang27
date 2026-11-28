@@ -1,8 +1,8 @@
 {
  "username": "Malang27",
- "total": 225,
- "current_streak": 32,
- "longest_streak": 32,
+ "total": 226,
+ "current_streak": 33,
+ "longest_streak": 33,
  "best_day": {
   "date": "2026-10-23",
   "level": 4,
@@ -21,7 +21,7 @@
   "2026-08": 0,
   "2026-09": 0,
   "2026-10": 149,
-  "2026-11": 68
+  "2026-11": 69
  },
  "days": [
   {
@@ -1871,6 +1871,11 @@
   },
   {
    "date": "2026-11-27",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-11-28",
    "level": 0,
    "count": 0
   }
